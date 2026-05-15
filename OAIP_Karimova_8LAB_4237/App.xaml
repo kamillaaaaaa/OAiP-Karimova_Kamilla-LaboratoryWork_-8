@@ -1,0 +1,9 @@
+﻿<Application x:Class="OAIP_Karimova_8LAB_4237.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:OAIP_Karimova_8LAB_4237"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
